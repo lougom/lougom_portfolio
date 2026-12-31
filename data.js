@@ -91,6 +91,10 @@ export default {
       "title": "ELIZA",
       "date": "30/03/2026 - 16/04/2026",
       "description": "During this 18‑day project I worked with a partner to implement a Small Language Model (SLM) in a Discord bot named Aeroguid. The bot acts as a virtual travel agency: it presents flight and accommodation suggestions, answers users’ questions, and, via tool calls, queries an unlimited database without saturating the model’s memory. After the bot succeeded, we built a simple web interface (HTML + CSS + JavaScript) for administering it; the JavaScript communicates with the port where Ollama hosts the model. We also provided a .sh auto‑install script that prepares the Python environment, downloads the Ollama models, creates the `.env` file containing all secret keys, and then launches the bot on the Discord server using the token. This project let us evaluate several models, analyze their performance and drawbacks, and deliver a qualitative, immediately usable Discord tool to the client.",
+      "demo": [
+        { "label": "Watch the Discord demo", "url": "demos/eliza/discord.mp4" },
+        { "label": "Watch the web demo", "url": "demos/eliza/web.mp4" }
+      ],
       "language": [
         { "Python": { "def": "Bot logic, calls to Ollama models, and Discord API", "url": "" } },
         { "Discord API": { "def": "Token management, events handling, and user interaction", "url": "" } },
