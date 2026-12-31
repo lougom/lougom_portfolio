@@ -29,10 +29,6 @@ function element_Create (Dictionary) {
     page_data.appendChild(div)
   }
 
-  if (Dictionary[0] == "demo" || Dictionary[0] == "code"){
-    element_Create_links(Dictionary);
-  }
-
   if (Dictionary[0] == "language" ){
     element_Create_language(Dictionary);
   };
