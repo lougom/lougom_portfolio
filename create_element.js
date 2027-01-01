@@ -29,6 +29,20 @@ function element_Create (Dictionary) {
     page_data.appendChild(div)
   }
 
+  if ((Dictionary[0] == "url" || Dictionary[0] == "demo") && Dictionary[1]){
+    const link = document.createElement('a');
+    link.className = 'project_link';
+    link.textContent = Dictionary[0] == "url" ? 'View project'
+      : /\.mp4$/.test(Dictionary[1]) ? 'Watch the demo' : 'Play the demo';
+    link.href = Dictionary[1];
+    link.target = '_blank';
+    link.rel = 'noopener';
+    const row = document.createElement('p');
+    row.style.textAlign = 'center';
+    row.appendChild(link);
+    page_data.appendChild(row);
+  }
+
   if (Dictionary[0] == "language" ){
     element_Create_language(Dictionary);
   };

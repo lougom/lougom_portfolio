@@ -165,3 +165,11 @@ paige_boarder:has(> .container_all_under_block) > .Bottom_all {
         animation: none;
     }
 }
+
+/* Lien « View project » d'un projet */
+.project_link {
+    display: inline-block; color: #e2e8f0; text-decoration: none;
+    font-family: 'Poppins', sans-serif; padding: 12px 24px; border-radius: 14px;
+    background: rgba(120, 130, 235, 0.16); border: 1px solid rgba(160, 170, 255, 0.35);
+}
+.project_link:hover, .project_link:focus-visible { background: rgba(120, 130, 235, 0.32); }
