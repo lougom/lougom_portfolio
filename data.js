@@ -391,6 +391,7 @@ export default {
     {"under_block":{
       "title": "Intern 2026 at iCube, Switzerland",
       "url": "https://github.com/lougom/projet_presentation/tree/main/MCP_iCUBE_stage",
+      "anonymisation": "https://github.com/lougom/projet_presentation/tree/main/Anonymisation_stage",
       "description_mor": [
         {
           "Transcription pipeline": {

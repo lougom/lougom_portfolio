@@ -29,10 +29,11 @@ function element_Create (Dictionary) {
     page_data.appendChild(div)
   }
 
-  if ((Dictionary[0] == "url" || Dictionary[0] == "demo") && Dictionary[1]){
+  if ((Dictionary[0] == "url" || Dictionary[0] == "demo" || Dictionary[0] == "anonymisation") && Dictionary[1]){
     const link = document.createElement('a');
     link.className = 'project_link';
-    link.textContent = Dictionary[0] == "url" ? 'View project'
+    link.textContent = Dictionary[0] == "anonymisation" ? 'View anonymisation project'
+      : Dictionary[0] == "url" ? 'View project'
       : /\.mp4$/.test(Dictionary[1]) ? 'Watch the demo' : 'Play the demo';
     link.href = Dictionary[1];
     link.target = '_blank';
