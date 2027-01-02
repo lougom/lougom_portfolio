@@ -33,7 +33,7 @@ function element_Create (Dictionary) {
     const link = document.createElement('a');
     link.className = 'project_link';
     link.textContent = Dictionary[0] == "anonymisation" ? 'View anonymisation project'
-      : Dictionary[0] == "url" ? 'View project'
+      : Dictionary[0] == "url" ? (/MCP_iCUBE_stage$/.test(Dictionary[1]) ? 'View MCP project' : 'View project')
       : /\.mp4$/.test(Dictionary[1]) ? 'Watch the demo' : 'Play the demo';
     link.href = Dictionary[1];
     link.target = '_blank';
